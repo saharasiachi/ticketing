@@ -44,4 +44,4 @@ Open http://localhost:5173
 These are demo credentials for local development only.
 
 ## Author
-Your Name, Bachelor's thesis project, Your University
+SaharAsiachi, Bachelor's thesis project
